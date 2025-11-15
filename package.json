@@ -1,0 +1,17 @@
+{
+    "name": "taller-playwright",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+      "test": "playwright test"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+      "@playwright/test": "^1.40.0",
+      "@types/node": "^18.0.0"
+    }
+  }
+  
